@@ -1,0 +1,24 @@
+{
+  "name": "domain-name-search-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for searching and checking .com domain availability via Porkbun API",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "domain-search-mcp": "./index.ts"
+  },
+  "scripts": {
+    "start": "bun run index.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.25.1",
+    "zod": "^4.2.1"
+  }
+}
